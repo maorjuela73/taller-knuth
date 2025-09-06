@@ -1,0 +1,12 @@
+# Asignación de variables
+x <- 10
+y <- 12
+x # Print implícito
+print(x) # Print explícito
+resultados <- sample(x = 1:10, size = 100, replace = TRUE)
+resultados # Consultar todos los datos
+resultados[1] # Consulta el dato #1
+resultados[42] # Consulta el dato #42
+
+
+

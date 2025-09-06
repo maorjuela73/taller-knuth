@@ -1,0 +1,28 @@
+install.packages("tidyverse")
+library(tidyverse)
+
+pos_x <- c(25,0,75,200)
+pos_y <- c(11,0,53,300)
+forma <- c("circle","circle","square","square")
+
+datos <- data.frame(pos_x,pos_y,forma)
+datos
+View(datos)
+
+ggplot(data = datos) +
+  geom_point(mapping = aes(x = pos_x,
+                           y = pos_y,
+                           shape = forma),
+             colour = "#0a5420",
+             size = 6) +
+  scale_shape_manual(values = c(16,15))
+
+View(mpg)
+
+ggplot(mpg) +
+  geom_point(mapping = aes(x = cyl, y = hwy), alpha = 0.5) +
+  facet_wrap(vars(fl)) + 
+  theme_classic()
+
+ggplot(mpg) +
+  geom_bar(mapping = aes(x = fl, fill = class))
